@@ -1,0 +1,3 @@
+SERVER_URL=http://localhost:4000
+STRIPE_KEY=# Your stripe publishable key
+EXPO_PUBLIC_SERVER_URL=http://192.168.100.6:4000
